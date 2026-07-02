@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HomePage</title>
+  </head>
+  <body>
+    <form action="table.html" method="GET">
+      <div>
+        <label for="username">Username:</label>
+        <input
+          type="text"
+          name="username"
+          id="username"
+          placeholder="Enter your Name"
+        />
+      </div>
+      <div>
+        <label for="phone">Phone Number:</label>
+        <input
+          type="tel"
+          name="phone"
+          id="phone"
+          placeholder="Enter your Number"
+        />
+      </div>
+      <div>
+        <label for="age">Age:</label>
+        <input type="number" name="age" id="age" min="18" max="59" />
+      </div>
+      <div>
+        <label for="address">Address:</label>
+        <textarea
+          name="address"
+          id="address"
+          placeholder="Enter your Address"
+        ></textarea>
+      </div>
+      <div>
+        <label for="email">Email Address:</label>
+        <input type="email" name="email" id="email" />
+      </div>
+      <div>
+        <label for="dob">Date of birth:</label>
+        <input type="date" name="dob" id="dob" />
+      </div>
+      <div>
+        <label for="eyecolor">Eye Color:</label>
+        <select name="eyecolor" id="eyecolor">
+          <option value="Green">Green</option>
+          <option value="Blue">Blue</option>
+          <option value="Brown">Brown</option>
+          <option value="Black">Black</option>
+        </select>
+      </div>
+      <div>
+        <label>Gender:</label>
+        <div>
+          <input type="radio" name="gender" id="male" value="Male" />
+          <label for="male">Male</label>
+          <input type="radio" name="gender" id="female" value="Female" />
+          <label for="female">Female</label>
+        </div>
+      </div>
+      <div>
+        TechStack:
+        <div>
+          <label for="HTML">HTML</label>
+          <input type="checkbox" name="HTML" id="HTML" value="HTML" />
+          <label for="CSS">CSS</label>
+          <input type="checkbox" name="CSS" id="CSS" value="CSS" />
+          <label for="JS">JS</label>
+          <input type="checkbox" name="JS" id="JS" value="JS" />
+          <label for="react">React</label>
+          <input type="checkbox" name="react" id="react" value="React" />
+          <label for="node">Node</label>
+          <input type="checkbox" name="node" id="node" value="Node" />
+        </div>
+      </div>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>

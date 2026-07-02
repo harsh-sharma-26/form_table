@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <table border="1">
+      <tr>
+        <th>Name</th>
+        <td id="name"></td>
+      </tr>
+      <tr>
+        <th>Phone Number</th>
+        <td id="phone"></td>
+      </tr>
+      <tr>
+        <th>Age</th>
+        <td id="age"></td>
+      </tr>
+      <tr>
+        <th>Address</th>
+        <td id="address"></td>
+      </tr>
+      <tr>
+        <th>Email Address</th>
+        <td id="email"></td>
+      </tr>
+      <tr>
+        <th>Date of Birth</th>
+        <td id="dob"></td>
+      </tr>
+      <tr>
+        <th>Eye Color</th>
+        <td id="eyecolor"></td>
+      </tr>
+      <tr>
+        <th>Gender</th>
+        <td id="gender"></td>
+      </tr>
+      <tr>
+        <th>TechStack</th>
+        <td id="techstack"></td>
+      </tr>
+    </table>
+
+    <script>
+      let username = document.getElementById("name");
+      let phone = document.getElementById("phone");
+      let age = document.getElementById("age");
+      let address = document.getElementById("address");
+      let email = document.getElementById("email");
+      let dob = document.getElementById("dob");
+      let eyecolor = document.getElementById("eyecolor");
+      let gender = document.getElementById("gender");
+      let techstack = document.getElementById("techstack");
+
+      new URLSearchParams(window.location.search).forEach((value, name) => {
+        if (name === "username") {
+          username.innerHTML = value;
+        }
+        if (name === "phone") {
+          phone.innerHTML = value;
+        }
+        if (name === "age") {
+          age.innerHTML = value;
+        }
+        if (name === "address") {
+          address.innerHTML = value;
+        }
+        if (name === "email") {
+          email.innerHTML = value;
+        }
+        if (name === "dob") {
+          dob.innerHTML = value;
+        }
+        if (name === "eyecolor") {
+          eyecolor.innerHTML = value;
+        }
+        if (name === "gender") {
+          gender.innerHTML = value;
+        }
+        if (name === "HTML") {
+          techstack.innerHTML += value + " ";
+        }
+        if (name === "CSS") {
+          techstack.innerHTML += value + " ";
+        }
+        if (name === "JS") {
+          techstack.innerHTML += value + " ";
+        }
+        if (name === "react") {
+          techstack.innerHTML += value + " ";
+        }
+        if (name === "node") {
+          techstack.innerHTML += value + " ";
+        }
+      });
+    </script>
+  </body>
+</html>
